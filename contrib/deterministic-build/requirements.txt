@@ -12,8 +12,7 @@ async-timeout==5.0.1 \
     --hash=sha256:d9321a7a3d5a6a5e187e824d2fa0793ce379a202935782d555d6e9d2735677d3
 attrs==22.2.0 \
     --hash=sha256:c9227bfc2f01993c03f68db37d1d15c9690188323c067c641f1a35ca58185f99
-certifi==2025.4.26 \
-    --hash=sha256:0a816057ea3cdefcef70270d2c515e4506bbc954f417fa5ade2021213bb8f0c6
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2025.4.26/648e71dc-7440-49ce-b272-265071536acc/82a735a4-1ced-472f-bfd2-f7967116d6d8/certifi-2025.4.26-py3-none-any.whl --hash=sha256:66f63d59852ffe7d76b37a90b2b86c0f29f245cb3fe867f86cde58c6d156d41c
 dnspython==2.4.2 \
     --hash=sha256:8dcfae8c7460a2f84b4072e26f1c9f4101ca20c071649cb7c34e8b6a93d58984
 electrum-aionostr==0.1.0 \
